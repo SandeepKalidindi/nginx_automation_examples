@@ -43,7 +43,7 @@ This demo guide serves as a valuable resource, offering a detailed step-by-step 
 
 ## GitHub Configurations
 
-First of all, fork and clone the repo. Next, create the following GitHub Actions secrets and variables in your forked repo.
+First of all, fork and clone the repo. Next, create the following GitHub Actions secrets and variables in your forked repo
 
 ### How to Add Secrets
 
